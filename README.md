@@ -1,6 +1,5 @@
 # Corrective RAG (CRAG) — LangChain + Groq + Chroma + Tavily
 
-A complete educational implementation of **Corrective Retrieval-Augmented Generation** using Python 3.12.
 
 It includes:
 - PDF, DOCX, TXT, and Markdown ingestion
