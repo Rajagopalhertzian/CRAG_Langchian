@@ -1,0 +1,3 @@
+{"question":"What is false-Correct?","gold_chunk_ids":[],"expected_route":"Correct"}
+{"question":"What happens when retrieval is ambiguous?","gold_chunk_ids":[],"expected_route":"Ambiguous"}
+{"question":"Ask about information absent from the corpus","gold_chunk_ids":[],"expected_route":"Incorrect"}

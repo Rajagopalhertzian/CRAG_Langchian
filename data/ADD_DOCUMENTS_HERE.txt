@@ -1,0 +1,2 @@
+Place your own PDF, DOCX, TXT, or Markdown knowledge-base files in this folder.
+This placeholder file is not indexed by the loader because it is named .txt? It is a TXT file and will be indexed.
